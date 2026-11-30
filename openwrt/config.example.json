@@ -1,0 +1,7 @@
+{
+  "bot_token": "123456789:REPLACE_WITH_BOTFATHER_TOKEN",
+  "allowed_user_ids": [
+    123456789
+  ],
+  "zapret2_service": "zapret2"
+}
